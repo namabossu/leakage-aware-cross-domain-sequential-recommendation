@@ -2,10 +2,12 @@
 
 The study uses four public secondary datasets: EdNet KT4 and ASSISTments for educational recommendation, and RetailRocket and Amazon Electronics for e-commerce recommendation.
 
-The raw datasets are not redistributed in this repository or the Zenodo release package. They remain subject to the access conditions, licences and terms of their respective providers. The repository archives the executed computational notebooks, experimental workflow documentation and reproducibility metadata supporting the four experiments.
+The raw datasets are not redistributed in this repository or the prepared Zenodo release package. They remain subject to the access conditions, licences and terms of their respective providers.
 
-## Evaluation tracks archived
+## Archived materials
+The prepared v1.2.0 release package contains the submission-ready manuscript, supplementary materials and the four experimental notebooks supplied for this submission. It also includes release notes and SHA-256 checksums. The package is ready for Zenodo deposit, but the new version has not yet been published.
 
+## Evaluation tracks
 The release distinguishes three separate evaluation tracks:
 
 1. **Principal common-cohort sampled benchmark.** Per-user chronological leave-two-out, common eligible cohort and bounded histories, training-only catalogue, and frozen candidate sets containing one held-out positive and 99 sampled unseen negatives.
@@ -14,19 +16,11 @@ The release distinguishes three separate evaluation tracks:
 
 These tracks are not pooled. The principal sampled benchmark is the primary four-dataset comparison. Later-period and full-catalogue analyses are secondary robustness evidence.
 
-## Dataset-level provenance
-
-- **EdNet KT4:** educational sequential recommendation experiment.
-- **ASSISTments:** educational sequential recommendation experiment.
-- **RetailRocket:** implicit-feedback e-commerce sequential recommendation experiment.
-- **Amazon Electronics:** e-commerce sequential recommendation experiment.
-
-The authoritative access location and bibliographic citation for the exact release of each source dataset should be retained in the manuscript and repository metadata. Raw source data should not be redistributed unless the original licence explicitly permits redistribution.
+## Repository
+The public GitHub repository is https://github.com/namabossu/leakage-aware-cross-domain-sequential-recommendation. The repository's notebook files should be checked against the v1.2.0 release package before describing them as byte-identical to the supplied submission notebooks.
 
 ## Archival status
+The prior Zenodo record DOI is 10.5281/zenodo.23199215. The v1.2.0 release package has been prepared but not deposited. Add the new version DOI to the manuscript and repository only after Zenodo confirms publication.
 
-The repository documents the prior Zenodo archive reference DOI 10.5281/zenodo.23199215. The corrected manuscript and supplementary materials have been prepared as a new release package, but a new Zenodo version must be published by the record owner before a new version DOI can be cited. Do not describe the new package as deposited until Zenodo confirms publication.
-
-## Dissertation Data Availability Statement
-
-> The empirical analyses use four publicly available datasets: EdNet KT4 and ASSISTments for educational recommendation, and RetailRocket and Amazon Electronics for e-commerce recommendation. The original datasets remain subject to the access conditions and licences of their respective providers and are therefore not redistributed as part of this reproducibility package. The executed experimental notebooks, workflow documentation and reproducibility metadata are archived in the public GitHub repository at https://github.com/namabossu/leakage-aware-cross-domain-sequential-recommendation. The associated Zenodo record is versioned. The DOI for the updated version should be inserted after the new deposit has been published.
+## Suggested Data Availability Statement
+> The empirical analyses use four publicly available datasets: EdNet KT4 and ASSISTments for educational recommendation, and RetailRocket and Amazon Electronics for e-commerce recommendation. The original datasets remain subject to the access conditions and licences of their respective providers and are therefore not redistributed as part of this reproducibility package. The experimental notebooks, workflow documentation and reproducibility metadata are available in the public GitHub repository at https://github.com/namabossu/leakage-aware-cross-domain-sequential-recommendation. The updated Zenodo version DOI will be added after publication of the new deposit.
