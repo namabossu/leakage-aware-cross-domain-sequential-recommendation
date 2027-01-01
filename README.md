@@ -1,44 +1,35 @@
-# Leakage-Aware Cross-Domain Common-Data Hybrid Framework for Explainable Sequential Recommendation
+# Leakage-Aware Cross-Domain Common-Data Hybrid Framework
 
 **Author:** Daniel Addae Boadu  
-**Institution:** Kwame Nkrumah University of Science and Technology (KNUST), Ghana  
-**Degree:** PhD in Information Technology
+**Institution:** KNUST, Ghana
 
-## Purpose
-Dissertation-level reproducibility package for four experiments spanning educational and e-commerce sequential recommendation.
+## Three distinct evaluation tracks
 
-## Experiments
-- **EdNet KT4** — educational sequential recommendation
-- **ASSISTments** — educational sequential recommendation
-- **RetailRocket** — e-commerce sequential recommendation
-- **Amazon Electronics** — e-commerce sequential recommendation
+### 1. Principal common-cohort sampled benchmark
+This is the primary four-dataset comparison. Within each dataset, models use the same eligible cohort, bounded permissible histories, training-only catalogue and frozen model-independent candidate sets. Each test query contains one held-out positive target and 99 sampled unseen negatives from the training catalogue. The split is per-user chronological leave-two-out, not a global calendar-time split. NDCG@10 is conditional on the sampled candidate distribution and is not a full-catalogue estimate.
 
-The framework combines collaborative filtering, Random Forest, GRU4Rec, SASRec and a BERT4Rec-style Transformer with validation-frozen XGBoost learning-to-rank fusion.
+### 2. Later-period / forward-time diagnostics
+These analyses use separately constructed future-time query populations and dataset-specific candidate eligibility rules. They are not the same test queries or candidate banks as the principal benchmark. They provide additional temporal evidence for selected datasets only and do not constitute a uniform four-dataset global-time benchmark.
 
-## Repository contents
-- `ednet_kt4.ipynb`
-- `assistments.ipynb`
-- `retailrocket.ipynb`
-- `amazon_electronics.ipynb`
-- `docs/DATA_AVAILABILITY.md`
-- `docs/REPRODUCIBILITY.md`
-- `CITATION.cff`
+### 3. Full-catalogue diagnostics
+These analyses rank against the eligible catalogue rather than a 100-item sampled candidate set. Some subsets are small, including 35 EdNet KT4 queries and 200 RetailRocket novel-target queries. Report query counts and eligibility rules. Do not compare these values as if they were principal sampled results.
 
-## Experimental controls
-The studies enforce chronological target isolation, common-data exposure within each dataset, model-independent frozen evaluation candidates and validation-only fusion development. The principal task ranks one held-out target against 99 uniformly sampled unseen negatives and reports Precision@10, HR/Recall@10, NDCG@10 and MRR@10. Applicable analyses include bootstrap confidence intervals, paired inference, repeated-seed retrained ablation, SHAP attribution, history robustness, neural scaling and efficiency analysis.
+## Principal common-cohort results
 
-## Data
-Raw datasets are not redistributed. Obtain them from their authoritative providers and comply with their respective licences and access conditions. See `docs/DATA_AVAILABILITY.md`.
+| Dataset | Selected principal architecture | Hybrid NDCG@10 | Comparator | Comparator NDCG@10 | Difference |
+|---|---|---:|---|---:|---:|
+| EdNet KT4 | CF + RF + GRU4Rec + SASRec + BERT4Rec-style | 0.788692 | CF | 0.677971 | +0.110721 |
+| ASSISTments | CF + RF + GRU4Rec + BERT4Rec-style | 0.634559 | CF | 0.508455 | +0.126104 |
+| RetailRocket | Five-component hybrid | 0.754355 | CF + SASRec + BERT4Rec-style | 0.753234 | +0.001121 |
+| Amazon Electronics | CF + RF + GRU4Rec + BERT4Rec-style | 0.368965 | BERT4Rec-style | 0.323031 | +0.045934 |
 
-## Reproducibility
-The four executed notebooks in the repository root are the authoritative computational records for the dissertation experiments. See `docs/REPRODUCIBILITY.md`.
+These are within-dataset sampled-ranking estimates, not a ranking of domain difficulty.
 
-## Citation and DOI
-Use the repository's `CITATION.cff` metadata when citing the software/reproducibility package.
+## Ablation and explainability
+Five-seed ablation refits the fusion-stage XGBRanker while holding cached base-model candidate scores fixed. It estimates fusion-stage contribution stability conditional on those outputs. It is not independent end-to-end retraining of all base recommenders. SHAP describes the fitted fusion model and is not causal evidence.
 
-**Zenodo DOI:** 10.5281/zenodo.23199215
+## Repository contents and data
+The four executed notebooks are the computational records. See docs/REPRODUCIBILITY.md, docs/EVALUATION_PROTOCOLS.md and docs/DATA_AVAILABILITY.md. Raw datasets are not redistributed and remain subject to provider access conditions and licences.
 
-The archived v1.0.0 release is persistently identified by the Zenodo DOI above.
-
-## Interpretation boundary
-Primary 1-positive + 99-negative results are conditional on the sampled candidate distribution and are not full-catalogue ranking estimates. Absolute metrics across datasets should not be interpreted as direct measures of relative domain difficulty.
+## Citation
+Use CITATION.cff. The previously deposited Zenodo record is identified by DOI 10.5281/zenodo.23199215. When a new version is deposited, retain the concept DOI and cite the version DOI where required. The Zenodo record must be updated with the corrected manuscript, supplementary materials and matching repository snapshot before this revision is described as archived.
