@@ -29,7 +29,9 @@ These are within-dataset sampled-ranking estimates, not a ranking of domain diff
 Five-seed ablation refits the fusion-stage XGBRanker while holding cached base-model candidate scores fixed. It estimates fusion-stage contribution stability conditional on those outputs. It is not independent end-to-end retraining of all base recommenders. SHAP describes the fitted fusion model and is not causal evidence.
 
 ## Repository contents and data
-The four executed notebooks are the computational records. See docs/REPRODUCIBILITY.md, docs/EVALUATION_PROTOCOLS.md and docs/DATA_AVAILABILITY.md. Raw datasets are not redistributed and remain subject to provider access conditions and licences.
+The four notebooks in the repository root are the current computational records. A submission release package v1.2.0 has been prepared with the newly supplied manuscript, supplementary materials and four supplied notebooks. The package is available for Zenodo deposit, but the new Zenodo version has not yet been published. Raw datasets are not redistributed and remain subject to provider access conditions and licences.
+
+See docs/REPRODUCIBILITY.md, docs/EVALUATION_PROTOCOLS.md and docs/DATA_AVAILABILITY.md.
 
 ## Citation
-Use CITATION.cff. The previously deposited Zenodo record is identified by DOI 10.5281/zenodo.23199215. When a new version is deposited, retain the concept DOI and cite the version DOI where required. The Zenodo record must be updated with the corrected manuscript, supplementary materials and matching repository snapshot before this revision is described as archived.
+The prior Zenodo record DOI is 10.5281/zenodo.23199215. A new version DOI must be added after the v1.2.0 package is published by Zenodo. Do not cite an unissued version DOI.
