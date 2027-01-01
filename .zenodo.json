@@ -1,48 +1,18 @@
 {
   "title": "A leakage-aware, common-data hybrid framework for explainable sequential recommendation across education and e-commerce",
   "upload_type": "software",
-  "version": "1.1.0",
-  "description": "Reproducibility package for a leakage-aware common-data hybrid sequential recommendation framework evaluated on EdNet KT4, ASSISTments, RetailRocket and Amazon Electronics. The package distinguishes the principal common-cohort sampled benchmark from separate later-period/forward-time and full-catalogue diagnostics. The principal benchmark uses per-user chronological leave-two-out and frozen one-positive/99-negative candidate sets. Later-period and full-catalogue analyses use separate query populations and candidate eligibility rules and are not pooled with the principal benchmark. Five-seed fusion-stage ablation is reported only for EdNet KT4, ASSISTments and Amazon Electronics because the matching executed RetailRocket experiment was not implemented. Raw source datasets are not redistributed and remain subject to their providers' terms and licences.",
+  "version": "1.2.0",
+  "description": "Submission release v1.2.0 contains the submission-ready manuscript, supplementary materials and four experimental notebooks for EdNet KT4, ASSISTments, RetailRocket and Amazon Electronics. It distinguishes the principal common-cohort sampled benchmark from separate later-period/forward-time and full-catalogue diagnostics. The principal benchmark uses per-user chronological leave-two-out and frozen one-positive/99-negative candidate sets. Later-period and full-catalogue analyses use separate query populations and candidate eligibility rules and are not pooled with the principal benchmark. Raw source datasets are not redistributed and remain subject to their providers' terms and licences. This metadata describes a prepared release package. The new version DOI is pending Zenodo publication.",
   "creators": [
-    {
-      "name": "Daniel Addae Boadu",
-      "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
-    },
-    {
-      "name": "Najim Ussiph",
-      "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
-    },
-    {
-      "name": "Kwame O. Peasah",
-      "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
-    },
-    {
-      "name": "Kate Takyi",
-      "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
-    },
-    {
-      "name": "Daniel Opoku",
-      "affiliation": "Department of Managerial Science, University of Education, Winneba, Ghana"
-    }
+    {"name": "Daniel Addae Boadu", "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"},
+    {"name": "Najim Ussiph", "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"},
+    {"name": "Kwame O. Peasah", "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"},
+    {"name": "Kate Takyi", "affiliation": "Department of Computer Science, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"},
+    {"name": "Daniel Opoku", "affiliation": "Department of Managerial Science, University of Education, Winneba, Ghana"}
   ],
-  "keywords": [
-    "sequential recommendation",
-    "recommender systems",
-    "common-data evaluation",
-    "temporal leakage",
-    "learning to rank",
-    "XGBRanker",
-    "explainable recommendation",
-    "EdNet KT4",
-    "ASSISTments",
-    "RetailRocket",
-    "Amazon Electronics"
-  ],
+  "keywords": ["sequential recommendation", "recommender systems", "common-data evaluation", "temporal leakage", "learning to rank", "XGBRanker", "explainable recommendation", "EdNet KT4", "ASSISTments", "RetailRocket", "Amazon Electronics"],
   "related_identifiers": [
-    {
-      "identifier": "https://github.com/namabossu/leakage-aware-cross-domain-sequential-recommendation",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    }
+    {"identifier": "https://github.com/namabossu/leakage-aware-cross-domain-sequential-recommendation", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.23199215", "relation": "isVersionOf", "scheme": "doi"}
   ]
 }
