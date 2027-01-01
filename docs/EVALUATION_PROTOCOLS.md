@@ -41,7 +41,7 @@ Full-catalogue results rank against the eligible catalogue and must not be prese
 | Dataset | Queries | Protocol | Comparison | NDCG@10 |
 |---|---:|---|---|---:|
 | EdNet KT4 | 35 | Full catalogue | CF / full hybrid | 0.075169 / 0.060884 |
-| ASSISTments | 250 | Full catalogue | CF+RF / four-component hybrid | 0.093339 / 0.089345 |
+| ASSISTments | 250 | Full catalogue | CF+RF / five-component hybrid | 0.093339 / 0.089345 |
 | RetailRocket | 200 | Full-catalogue novel targets | Five-tier / CF+SASRec+BERT4Rec-style | 0.008155 / 0.015777 |
 
 Query counts, target eligibility and catalogue definition must accompany every full-catalogue result. No full-catalogue result should be substituted for the principal NDCG@10.
